@@ -31,9 +31,11 @@ TWE-LITEを接続するときは、必ず以下の手順を守ってPCとの接�
 
 ## ピン配置
 **TWELITE R**
+
 ![image](https://github.com/nearfactory/2024-toin-cansat/assets/93475805/2e30dbba-23c2-4417-96bb-803de8a00643)
 
 **TWELITE R3**
+
 ![image](https://github.com/nearfactory/2024-toin-cansat/assets/93475805/8319ac0a-e048-4dfe-89df-d4961f83fab9)
 
 ## 参考資料
