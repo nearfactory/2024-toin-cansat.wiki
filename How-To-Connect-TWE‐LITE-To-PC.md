@@ -30,7 +30,7 @@ TWE-LITEを接続するときは、必ず以下の手順を守ってPCとの接�
 * TWELITE R と TWE-LITE は **TXどうし、RXどうし** を接続すること（通常はTX-RX/RX-TXで接続する/実機にて動作確認済み）
 
 ## ピン配置
-**TWELITE R*
+**TWELITE R**
 ![image](https://github.com/nearfactory/2024-toin-cansat/assets/93475805/2e30dbba-23c2-4417-96bb-803de8a00643)
 
 **TWELITE R3**
